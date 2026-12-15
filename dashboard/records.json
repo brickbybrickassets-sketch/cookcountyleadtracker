@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-13T22:35:14.559606Z",
+  "fetched_at": "2026-12-15T03:09:30.208617Z",
   "source": "Cook County Clerk Recordings",
   "date_range": {
-    "from": "12/06/2026",
-    "to": "12/13/2026"
+    "from": "12/08/2026",
+    "to": "12/15/2026"
   },
   "total": 0,
   "with_address": 0,
